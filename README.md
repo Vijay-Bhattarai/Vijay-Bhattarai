@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Bijay Bhattarai
 
-### 👨‍💻 Backend Engineer | Go (Golang) | Python | Django | Gin | PostgreSQL | AWS
+### 👨‍💻 Digital Marketing & CRM Specialist | Python & Golang Developer Django | Gin | PostgreSQL | AWS
 
 ## 🌐 Socials:
 
@@ -11,13 +11,11 @@
 
 # 💫 About Me:
 
-I'm a Backend Engineer with experience in backend and full-stack development, specializing in Go (Golang), Python, Django, Django REST Framework, and RESTful API development. I work on backend services, application logic, database management, and third-party API integrations, with a focus on building reliable, maintainable, and scalable applications.
+I'm a Digital Marketing & CRM Specialist and Backend Developer with experience in digital marketing, CRM management, business operations, and backend and full-stack development.
 
-My technical experience includes Go, Gin, Python, Django, PostgreSQL, MongoDB, React.js, Docker, Git, and AWS. I also have experience with Node.js, JavaScript, frontend development, and building web applications.
+My marketing experience includes social media management, email marketing, CRM operations, marketing automation, lead generation, online reputation management, and basic Google Ads/PPC activities.
 
-Alongside software development, I have professional experience in business operations, CRM management, digital marketing, sales, and business development. As a Co-Founder & Sales Manager, I was involved in business strategy, product development, client acquisition, team coordination, and business operations.
-
-I'm interested in backend architecture, distributed systems, cloud infrastructure, and Artificial Intelligence. I enjoy exploring new technologies, solving engineering problems, and building practical software products.
+Alongside marketing, I have a software development background specializing in Go (Golang), Python, Django, Django REST Framework, and REST API development. I enjoy building backend services, working with databases, integrating third-party APIs, and developing practical software applications.
 
 
 ## 🛠️ Tech Stack
