@@ -17,6 +17,21 @@ My marketing experience includes social media management, email marketing, CRM o
 
 Alongside marketing, I have a software development background specializing in Go (Golang), Python, Django, Django REST Framework, and REST API development. I enjoy building backend services, working with databases, integrating third-party APIs, and developing practical software applications.
 
+📈 Digital Marketing & CRM
+
+Social Media Management
+
+Email Marketing & Marketing Automation
+
+CRM Management
+
+Google Ads & Basic PPC
+
+SEO & Lead Generation
+
+Online Reputation Management
+
+Business Development & Sales
 
 ## 🛠️ Tech Stack
 
