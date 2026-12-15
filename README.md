@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Bijay Bhattarai
 
-### 👨‍💻 Digital Marketing & CRM Specialist | Python & Golang Developer Django | Gin | PostgreSQL | AWS
+### 👨‍💻 Python & Golang Developer Django | Gin | PostgreSQL | AWS
 
 ## 🌐 Socials:
 
@@ -16,18 +16,6 @@ I'm a Digital Marketing & CRM Specialist and Backend Developer with experience i
 My marketing experience includes social media management, email marketing, CRM operations, marketing automation, lead generation, online reputation management, and basic Google Ads/PPC activities.
 
 Alongside marketing, I have a software development background specializing in Go (Golang), Python, Django, Django REST Framework, and REST API development. I enjoy building backend services, working with databases, integrating third-party APIs, and developing practical software applications.
-
-## 📈 Digital Marketing & CRM
-
-| **Category** | **Skills & Experience** |
-|---|---|
-| 📱 Social Media | Social Media Management, Content Management |
-| 📧 Email Marketing | Email Campaigns, Marketing Automation |
-| 🤝 CRM | CRM Management, Lead Management |
-| 📊 Paid Advertising | Google Ads, Basic PPC |
-| 🔍 Marketing | SEO, Lead Generation |
-| ⭐ Reputation | Online Reputation Management |
-| 💼 Business | Business Development, Sales |
 
 ## 🛠️ Tech Stack
 
