@@ -11,11 +11,13 @@
 
 # 💫 About Me:
 
-I'm a Digital Marketing & CRM Specialist and Backend Developer with experience in digital marketing, CRM management, business operations, and backend and full-stack development.
+I'm a Backend Developer with experience in backend and full-stack development, specializing in Python, Django, Django REST Framework, Go (Golang), and REST API development.
 
-My marketing experience includes social media management, email marketing, CRM operations, marketing automation, lead generation, online reputation management, and basic Google Ads/PPC activities.
+My development experience includes building backend services, developing web applications, working with PostgreSQL and MongoDB, integrating third-party APIs, and managing application logic. I'm also familiar with React.js, Docker, AWS, Git, and GitHub.
 
-Alongside marketing, I have a software development background specializing in Go (Golang), Python, Django, Django REST Framework, and REST API development. I enjoy building backend services, working with databases, integrating third-party APIs, and developing practical software applications.
+Alongside software development, I have a professional background in digital marketing, CRM management, marketing automation, email marketing, lead generation, social media management, and business operations.
+
+Currently, I'm building personal projects including JobTrackr, KitchenSync, and My Digital Year while continuing to improve my backend development skills and contribute to open-source projects.
 
 ## 🛠️ Tech Stack
 
